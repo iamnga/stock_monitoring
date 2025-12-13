@@ -216,6 +216,7 @@ function App() {
                       selected={selectedDate}
                       onSelect={(date) => date && setSelectedDate(date)}
                       locale={vi}
+                      disabled={(date) => date > new Date()}
                     />
                   </PopoverContent>
                 </Popover>
