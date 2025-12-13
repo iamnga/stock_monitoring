@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(web-artifacts-builder)",
+      "Bash(bash scripts/init-artifact.sh:*)",
+      "Bash(pnpm add:*)",
+      "Bash(if exist App.css del App.css)",
+      "Bash(bash:*)"
+    ]
+  }
+}
