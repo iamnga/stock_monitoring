@@ -287,12 +287,9 @@ function App() {
                       <TableHead className="font-bold sticky left-0 bg-white z-10">
                         Mã CP
                       </TableHead>
-                      {getDateColumns().map((date, idx) => (
+                      {getDateColumns().map((date) => (
                         <TableHead key={date} className="text-right font-bold min-w-[100px]">
                           {date}
-                          <div className="text-xs font-normal text-slate-500">
-                            T-{getDateColumns().length - 1 - idx}
-                          </div>
                         </TableHead>
                       ))}
                     </TableRow>
